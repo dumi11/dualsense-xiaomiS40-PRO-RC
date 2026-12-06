@@ -1,0 +1,16 @@
+# Local config / secrets - never commit real IPs or tokens
+.env
+*.env
+config.py
+*.token
+secrets.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS cruft
+.DS_Store
+Thumbs.db
